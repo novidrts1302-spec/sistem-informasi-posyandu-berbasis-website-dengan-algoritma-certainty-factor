@@ -1,0 +1,354 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f5f7;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Layout Utama */
+.app-container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    background-color: #ffffff;
+    border-right: 1px solid #d1d5db;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 16px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 20px;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #e5e7eb;
+    border: 1px solid #9ca3af;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4b5563;
+}
+
+.profile-info h3 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.profile-info p {
+    font-size: 11px;
+    color: #6b7280;
+}
+
+/* Navigasi Sidebar */
+.menu-nav {
+    list-style: none;
+}
+
+.menu-nav li {
+    margin-bottom: 6px;
+}
+
+.menu-nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 12px;
+    font-size: 13px;
+    color: #374151;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.menu-nav li.active a, .menu-nav a:hover {
+    background-color: #e5e7eb;
+    font-weight: 700;
+    color: #111827;
+}
+
+/* Tombol Keluar / Logout */
+.sidebar-footer {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 12px;
+}
+
+.btn-logout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 9px 12px;
+    background: transparent;
+    border: none;
+    color: #374151;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn-logout:hover {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+/* Main Content Area */
+.main-content {
+    flex: 1;
+    padding: 20px 24px;
+    overflow-y: auto;
+}
+
+/* Header Atas */
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #d1d5db;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.content-header h1 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.date-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* Ringkasan Data Cards */
+.section-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 12px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: #374151;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.dot-green { background-color: #22c55e; }
+.dot-yellow { background-color: #eab308; }
+.dot-red { background-color: #ef4444; }
+
+.card-value {
+    font-size: 20px;
+    font-weight: 800;
+    color: #111827;
+    margin-top: 6px;
+}
+
+.card-value span {
+    font-size: 12px;
+    font-weight: 400;
+    color: #4b5563;
+}
+
+.card-icon {
+    font-size: 24px;
+    color: #6b7280;
+}
+
+/* Layout Grid Baris Kedua (Grafik & Informasi Balita) */
+.grid-row-2 {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.box-card {
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.chart-wrapper {
+    position: relative;
+    height: 180px;
+    width: 100%;
+}
+
+.note-text {
+    font-size: 10px;
+    color: #6b7280;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* Informasi Balita Detail */
+.child-info-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 15px;
+}
+
+.child-avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background-color: #f3f4f6;
+    border: 1px solid #d1d5db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    flex-shrink: 0;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.info-table td {
+    padding: 5px 0;
+    font-size: 12px;
+    color: #374151;
+}
+
+.info-table td.label {
+    width: 95px;
+    font-weight: 600;
+}
+
+.info-table td.separator {
+    width: 15px;
+    text-align: center;
+}
+
+.info-table td.value {
+    font-weight: 600;
+    color: #111827;
+}
+
+/* Baris Ketiga (Tabel Hasil Pemeriksaan) */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.data-table th {
+    background-color: #f3f4f6;
+    color: #374151;
+    padding: 8px 10px;
+    text-align: center;
+    border: 1px solid #d1d5db;
+    font-weight: 600;
+}
+
+.data-table td {
+    padding: 8px 10px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    color: #1f2937;
+}
+
+.badge-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    background-color: #ecfdf5;
+    color: #15803d;
+    border: 1px solid #a7f3d0;
+}
+
+.btn-secondary {
+    padding: 7px 12px;
+    background-color: #e5e7eb;
+    border: 1px solid #9ca3af;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #374151;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background-color: #d1d5db;
+}
+
+/* Footer Halaman */
+footer {
+    background-color: #e5e7eb;
+    border-top: 1px solid #d1d5db;
+    padding: 8px 20px;
+    font-size: 11px;
+    color: #4b5563;
+}

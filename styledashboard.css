@@ -1,0 +1,335 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f5f7;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Layout Utama */
+.container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background-color: #ffffff;
+    border-right: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #e0e0e0;
+    border: 1px solid #888;
+    display: flex;
+    align-items: center;
+    justify-content: justify-content;
+    font-weight: bold;
+    justify-content: center;
+}
+
+.profile-info h3 {
+    font-size: 13px;
+    margin-bottom: 2px;
+}
+
+.profile-info p {
+    font-size: 11px;
+    color: #666;
+}
+
+/* Navigasi */
+.menu-list {
+    list-style: none;
+}
+
+.menu-list li {
+    margin-bottom: 5px;
+}
+
+.menu-list a {
+    display: block;
+    padding: 8px 10px;
+    font-size: 13px;
+    color: #333;
+    text-decoration: none;
+    border-rounded: 4px;
+    border-radius: 4px;
+}
+
+.menu-list li.active a, .menu-list a:hover {
+    background-color: #e5e7eb;
+    font-weight: bold;
+}
+
+/* Box Login Sidebar */
+.login-box {
+    border: 1px solid #999;
+    background-color: #f9f9f9;
+    padding: 12px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.login-box p {
+    font-size: 11px;
+    color: #555;
+}
+
+.login-box .username {
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.btn-logout {
+    width: 100%;
+    padding: 5px;
+    background: #fff;
+    border: 1px solid #888;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.btn-logout:hover {
+    background: #eee;
+}
+
+/* Main Content Area */
+.main-content {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.header-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.header-title h1 {
+    font-size: 18px;
+}
+
+.header-title span {
+    font-size: 11px;
+    color: #777;
+    font-style: italic;
+}
+
+/* Ringkasan Cards */
+.section-title {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-info .status {
+    font-size: 11px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.dot-green { background: #22c55e; }
+.dot-yellow { background: #eab308; }
+.dot-red { background: #ef4444; }
+
+.card-info .count {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.card-info .count span {
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.card-icon {
+    font-size: 20px;
+}
+
+/* Section Bawah (Grafik + Form) */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 15px;
+}
+
+.box {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 12px;
+}
+
+.box-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.btn-close {
+    border: 1px solid #888;
+    background: #fff;
+    padding: 2px 6px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Form Styling */
+.inner-form-box {
+    border: 1px solid #ddd;
+    background: #fafafa;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.form-title {
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 8px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 11px;
+    margin-bottom: 3px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 5px;
+    font-size: 11px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.form-row-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.status-gizi {
+    font-size: 11px;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 8px;
+    background: #e5e7eb;
+    border: 1px solid #999;
+    font-weight: bold;
+    font-size: 11px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.btn-submit:hover {
+    background: #d1d5db;
+}
+
+.form-note {
+    font-size: 9px;
+    color: #666;
+    font-style: italic;
+    text-align: center;
+    margin-top: 4px;
+}
+
+/* Canvas Grafik */
+.chart-container {
+    position: relative;
+    height: 250px;
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    background-color: #e5e7eb;
+    border-top: 1px solid #ccc;
+    padding: 6px 15px;
+    font-size: 11px;
+    color: #555;
+}
